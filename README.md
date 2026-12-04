@@ -1,13 +1,23 @@
-### Find someone by photo, without the fluff
+### Notes from a daily FaceSeek habit
 
-I keep notes on **find someone by photo** and **find a person free**: which photos work, which sources confirm a hit, and where results go wrong.
+I write code for a living. I also keep running into photos with no name attached: a screenshot, an old team picture, a stranger in a listing. FaceSeek is where I start.
 
-Everything I use day to day lives at [FaceSeek](https://faceseek.online/?utm_source=github&utm_medium=profile&utm_campaign=4Guskin4) - upload a photo, get a candidate, then verify with public sources before you reach out.
+**How I use it**
 
-What I actually check:
+The first check is free and needs no account, so I run it before deciding whether a case deserves more time. Deeper reports cost tokens, and I spend those only when the first pass gives me something real.
 
-- whether the image is recent, sharp and front-facing
-- whether the same face appears under a second name
-- whether a phone, email or address lines up with the photo
+**The rule I keep**
 
-Start here: [FaceSeek](https://faceseek.online/?utm_source=github&utm_medium=profile&utm_campaign=4Guskin4).
+A face match is a lead, not an answer. I do not act on it until a second public source agrees.
+
+**Where it gets shaky**
+
+Old photos, heavy filters, mirrored selfies and twins. When I see one of those, I trust the result less and check harder.
+
+**Also handy**
+
+Name, phone, email and address lookups, for when I have text instead of a picture. It still works when the person has no social profile and all I have is one image.
+
+Where I start every time: FaceSeek
+
+[FaceSeek](https://faceseek.online/?utm_source=github&utm_medium=profile&utm_campaign=4Guskin4)
